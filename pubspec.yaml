@@ -19,7 +19,7 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 version: 1.0.0+1
 
 environment:
-  sdk: ^3.10.7
+  sdk: ^3.8.1
 
 # Dependencies specify other packages that your package needs in order to work.
 # To automatically upgrade your package dependencies to the latest versions
@@ -28,34 +28,53 @@ environment:
 # the latest version available on pub.dev. To see which dependencies have newer
 # versions available, run `flutter pub outdated`.
 dependencies:
-  bloc: ^9.2.1
-  cupertino_icons: ^1.0.8
-  dartz: ^0.10.1
-  dio: ^5.9.2
   flutter:
     sdk: flutter
-  flutter_bloc: ^9.1.1
-  flutter_getit: ^3.0.1
-  flutter_localizations:
-    sdk: flutter
-  flutter_svg: ^2.3.0
+
+  cupertino_icons: ^1.0.8
+
+  bloc: ^9.1.0
+  flutter_bloc: ^9.1.0
+
+  dartz: ^0.10.1
+
+  dio: ^5.4.0
+
+  flutter_getit: ^3.0.0
+
   get_it: ^7.7.0
-  google_maps_flutter: ^2.15.0
+
+  flutter_svg: ^2.0.17
+
+  google_maps_flutter: ^2.12.0
+
   hive: ^2.2.3
   hive_flutter: ^1.1.0
-  flutter_otp_kit: ^3.1.0
+
   intl: ^0.20.2
-  http: ^1.6.0
+
+  http: ^1.2.0
+
+  flutter_localizations:
+    sdk: flutter
+
+  # الحزم الإضافية الموجودة في مشروعك الأول
+  flutter_otp_kit: ^3.1.0
+
   firebase_core: ^4.13.0
   firebase_messaging: ^16.5.0
-  flutter_local_notifications: ^21.0.0
-  geolocator: ^14.0.3
+  flutter_local_notifications: ^20.1.0
+
+  geolocator: ^14.0.2
+
 
 dev_dependencies:
-  flutter_lints: ^6.0.0
   flutter_test:
     sdk: flutter
-  intl_utils: ^2.8.14
+
+  flutter_lints: ^5.0.0
+
+  intl_utils: ^2.8.7
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec

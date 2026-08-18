@@ -1,13 +1,13 @@
 import 'package:driver_application/core/utils/app_colors.dart';
 import 'package:driver_application/core/utils/app_text_style.dart';
-import 'package:flutter/material.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:google_maps_flutter/google_maps_flutter.dart';
-import 'package:driver_application/core/utils/service_locator.dart';
 import 'package:driver_application/features/Shipment/data/models/route_info.dart';
 import 'package:driver_application/features/Shipment/domain/repo/shipment_repo.dart';
 import 'package:driver_application/features/Shipment/presentation/manager/cubit/get_route_cubit.dart';
 import 'package:driver_application/features/Shipment/presentation/manager/cubit/get_route_state.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:google_maps_flutter/google_maps_flutter.dart';
+import 'package:driver_application/core/utils/service_locator.dart';
 
 class MapView extends StatefulWidget {
   const MapView({
@@ -127,7 +127,6 @@ class _MapViewState extends State<MapView> {
                   ),
                   markers: {pickupMarker, destinationMarker},
                   polylines: _polylines,
-                  markerType: GoogleMapMarkerType.advancedMarker,
                 ),
                 Positioned(
                   bottom: 100,

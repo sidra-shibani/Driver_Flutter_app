@@ -1,5 +1,5 @@
-import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:driver_application/core/notifications/services/local_notification_service.dart';
+import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 
 class FlutterLocalNotificationServiceImpl implements LocalNotificationService {
   final FlutterLocalNotificationsPlugin _localNotificationsPlugin;
@@ -7,7 +7,7 @@ class FlutterLocalNotificationServiceImpl implements LocalNotificationService {
   FlutterLocalNotificationServiceImpl({
     FlutterLocalNotificationsPlugin? localNotificationsPlugin,
   }) : _localNotificationsPlugin =
-            localNotificationsPlugin ?? FlutterLocalNotificationsPlugin();
+           localNotificationsPlugin ?? FlutterLocalNotificationsPlugin();
 
   static const String _channelId = 'high_importance_channel';
   static const String _channelName = 'High Importance Notifications';
@@ -16,8 +16,9 @@ class FlutterLocalNotificationServiceImpl implements LocalNotificationService {
 
   @override
   Future<void> initialize() async {
-    const androidInitializationSettings =
-        AndroidInitializationSettings('@mipmap/ic_launcher');
+    const androidInitializationSettings = AndroidInitializationSettings(
+      '@mipmap/ic_launcher',
+    );
 
     const darwinInitializationSettings = DarwinInitializationSettings(
       requestAlertPermission: true,
@@ -37,9 +38,10 @@ class FlutterLocalNotificationServiceImpl implements LocalNotificationService {
       },
     );
 
-    final androidNotificationPlugin =
-        _localNotificationsPlugin.resolvePlatformSpecificImplementation<
-            AndroidFlutterLocalNotificationsPlugin>();
+    final androidNotificationPlugin = _localNotificationsPlugin
+        .resolvePlatformSpecificImplementation<
+          AndroidFlutterLocalNotificationsPlugin
+        >();
 
     if (androidNotificationPlugin != null) {
       await androidNotificationPlugin.createNotificationChannel(
